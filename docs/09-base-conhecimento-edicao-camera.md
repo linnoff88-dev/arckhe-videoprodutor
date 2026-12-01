@@ -42,13 +42,13 @@ A base mais completa. É o conhecimento que a skill `video-plan-editor` consome.
 - `~/projetos/promptprof/kairoboost/presets.md` — presets de estilo.
 - `~/projetos/promptprof/kairoboost/SYSTEM-PROMPT.md` — system prompt do refinador.
 
-## 5. Neste repo — `skill-videoprodutor/docs/`
+## 5. Neste repo — `skill-arckhe-videoprodutor/docs/`
 
 Mais arquitetura da fábrica do que técnica de ediçêo, mas complementa:
 
 - `03-camadas-de-movimento.md` — as camadas de movimento de um vídeo profissional.
 - `08-mapa-libs-motion.md` — mapa de libs de motion/efeitos
-  (também em `skill/videoprodutor/references/mapa-libs-motion.md`).
+  (também em `skill/arckhe-videoprodutor/references/mapa-libs-motion.md`).
 
 ## Como usar (ordem sugerida)
 

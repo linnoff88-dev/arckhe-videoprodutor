@@ -1,8 +1,8 @@
 ï»¿# videoprodutor ê¢â¬â o Produtor ê°Å¸Å½Â¬
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -16,11 +16,11 @@ PadrêÂ£o: PT-BR, dark premium êÂ¢mbar, 16:9 **e** 9:16, CTA ARCKHÉ AI
 
 ## A skill (fonte êÂºnica)
 
-A skill vive em **[`skills/videoprodutor/`](skills/videoprodutor/)** ê¢â¬â êÂ© a **fonte êÂºnica** do projeto.
+A skill vive em **[`skills/arckhe-videoprodutor/`](skills/arckhe-videoprodutor/)** ê¢â¬â êÂ© a **fonte êÂºnica** do projeto.
 Ela veio do repo `skill-videoprodutor`, que **serêÂ¡ aposentado**; nêÂ£o edite cêÂ³pias fora daqui.
 
 ```
-skills/videoprodutor/
+skills/arckhe-videoprodutor/
 ê¢âÅê¢ââ¬ê¢ââ¬ SKILL.md                      # o orquestrador (v0.2.0)
 ê¢âÅê¢ââ¬ê¢ââ¬ CHANGELOG.md
 ê¢âÅê¢ââ¬ê¢ââ¬ references/
@@ -61,7 +61,7 @@ LINK/ASSUNTO
 
 | Pasta | O que êÂ© |
 |---|---|
-| `skills/videoprodutor/` | **a skill** ê¢â¬â fonte êÂºnica (SKILL.md + references + scripts). |
+| `skills/arckhe-videoprodutor/` | **a skill** ê¢â¬â fonte êÂºnica (SKILL.md + references + scripts). |
 | `guia/` | pêÂ¡gina landing + guia de uso (GitHub Pages). |
 | `docs/` | a anêÂ¡lise de arquitetura que originou o projeto (00ê¢â¬â09). |
 | `videos/hormozi-12-dicas/` | o caso de referêÂªncia funcional de onde a skill foi destilada. |
@@ -104,6 +104,6 @@ Backlog e decisêÂµes em aberto (motor a longo prazo, timing por palavra, vo
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
