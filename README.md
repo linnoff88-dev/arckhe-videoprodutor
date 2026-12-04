@@ -12,11 +12,11 @@ Padrão: PT-BR, dark premium âmbar, 16:9 **e** 9:16, CTA ARCKHÉ AI.
 
 ## A skill (fonte única)
 
-A skill vive em **[`skills/arckhe-videoprodutor/`](skills/arckhe-videoprodutor/)** — é a **fonte única** do projeto.
+A skill vive em **[`https://linnoff88-dev.github.io/arckhe-videoprodutor/`](https://linnoff88-dev.github.io/arckhe-videoprodutor/)** — é a **fonte única** do projeto.
 Ela veio do repo `skill-videoprodutor`, que **será aposentado**; não edite cópias fora daqui.
 
 ```
-skills/arckhe-videoprodutor/
+https://linnoff88-dev.github.io/arckhe-videoprodutor/
 ├── SKILL.md                      # o orquestrador (v0.2.0)
 ├── CHANGELOG.md
 ├── references/
@@ -57,7 +57,7 @@ LINK/ASSUNTO
 
 | Pasta | O que é |
 |---|---|
-| `skills/arckhe-videoprodutor/` | **a skill** — fonte única (SKILL.md + references + scripts). |
+| `https://linnoff88-dev.github.io/arckhe-videoprodutor/` | **a skill** — fonte única (SKILL.md + references + scripts). |
 | `guia/` | página landing + guia de uso (GitHub Pages). |
 | `docs/` | a análise de arquitetura que originou o projeto (00–09). |
 | `videos/hormozi-12-dicas/` | o caso de referência funcional de onde a skill foi destilada. |
