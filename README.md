@@ -35,7 +35,7 @@ https://linnoff88-dev.github.io/arckhe-videoprodutor/
 
 ## As 3 camadas
 
-1. **Carckhe** — fundo com profundidade: imagem (flux2-klein) com véu + parallax/ken-burns.
+1. **Cinema** — fundo com profundidade: imagem (flux2-klein) com véu + parallax/ken-burns.
 2. **Texto cinético** — número/título/barra/ênfase animados com GSAP.
 3. **Ilustração do tópico** — ícone/diagrama/contador que MOSTRA o que se narra.
 
